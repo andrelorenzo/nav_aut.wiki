@@ -1,7 +1,4 @@
-# Introduction 
-Getting started can be a difficult task when trying to use other peoples code, for that i am writing this wiki, to better understand the why and how this collection of packages works.
-
-### 1. Packages
+# 1. Packages
 First of all, we are running ros2 humble and all dependencies can be configure via `rosdep`, but in any case here is a list of all the dependencies that this repository uses:
 
 ```
